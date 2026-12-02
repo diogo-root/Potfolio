@@ -1,14 +1,5 @@
 import "./home.css";
-import DepthCarousel from './DepthCarousel';
 import image1 from "../../assets/img1.jpg";
-
-const items = [
-  { image: image1, alt: 'One' },
-  { image: image1, alt: 'two' },
-  { image: image1, alt: 'tree' },
-  { image: image1, alt: 'for' },
-  { image: image1, alt: 'five' },
-];
 
 function Home(){
     return(
@@ -19,7 +10,7 @@ function Home(){
                     <span className="mobile-text">// INDEPENDENT WEB DEVELOPER . ITALY</span>
                 </p>
                 <h1>
-                    <span className="desktop-text">I turn Ideas into digital experiences.<br /> Built with purpose.</span>
+                    <span className="desktop-text">I turn Ideas into digital experiences. Built with purpose.</span>
                     <span className="mobile-text">I turn Ideas into digital experiences.</span>
                     
                 </h1>
@@ -29,32 +20,10 @@ function Home(){
                 </p>
                 <button>Explore my work</button>
             </div>
-            <div className="right">
-                <div className="carrousel" style={{ height: '100%', position: 'relative' }}>
-                <DepthCarousel
-                    items={items}
-                    depth={220}
-                    spread={140}
-                    tilt={22}
-                    tiltDirection="right"
-                    perspective={1000}
-                    visibleCards={2}
-                    falloff={0.2}
-                    blur={16}
-                    autoplay
-                    loop
-                    cardWidth={370}
-                    cardHeight={370}
-                    radius={2}
-                    tint="#05060a"
-                    duration={700}
-                    ease="power3.out"
-                    autoplayDelay={3200}
-                    showControls={false}
-                    showIndicators={false}
-                />
-                </div>                
-            </div>
+                <div className="showcase">
+                    <div className="window window-back"><img src={image1} alt="imagem" /></div>
+                    <div className="window window-front"><img src={image1} alt="imagem" /></div>
+                </div>
         </section>
     );
 }

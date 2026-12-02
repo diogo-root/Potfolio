@@ -3,8 +3,14 @@ import "./header.css";
 function Header(){
     return(
         <header>
-            <h1>Diogo F.Cirigliano</h1>
-            <Navbar/>
+            <div className="leftnavbar">
+                <h1>Diogo F.Cirigliano</h1>
+                <Navbar/>
+            </div>
+            <ul>
+                <li><a href="#">Enquires: ciriglianodiogo@gmail.com</a></li>
+                <li><a href="#">[Contact]</a></li>
+            </ul>
         </header>            
     );
 }

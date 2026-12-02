@@ -7,11 +7,16 @@ header{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding-inline: clamp(20px, 10vw, 192px);
+    padding-inline: clamp(20px, 6vw, 96px);
     position: fixed;
     z-index: 1;
 }
-
+.leftnavbar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+}
 /* Mobile pequeno */
 @media (max-width: 375px) { }
 

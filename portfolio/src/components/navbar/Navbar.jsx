@@ -6,7 +6,6 @@ function NavbarHeader(){
                 <a href="#"><li>[Work]</li></a>
                 <a href="#"><li>[about]</li></a>
                 <a href="#"><li>[projects]</li></a>
-                <a href="#"><li>[contacts]</li></a>
             </ul>
         </nav>
     );
