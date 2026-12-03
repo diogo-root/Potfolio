@@ -5,6 +5,7 @@ function Home(){
     return(
         <section className="home">
             <div className="left">
+                <h2 className="mobilelogo">Diogo F.Cirigliano</h2>
                 <p>
                     <span className="desktop-text">// INDEPENDENT WEB DEVELOPER . ITALY - WORLDWIDE</span>
                     <span className="mobile-text">// INDEPENDENT WEB DEVELOPER . ITALY</span>
