@@ -8,7 +8,7 @@ function Header(){
                 <Navbar/>
             </div>
             <ul className="right-header-navbar">
-                <li><a href="#">Enquires: ciriglianodiogo@gmail.com</a></li>
+                <li><a href="#">Inquiries: ciriglianodiogo@gmail.com</a></li>
                 <li><a href="#">[Contact]</a></li>
             </ul>
         </header>            

@@ -9,13 +9,18 @@ header{
     align-items: center;
     padding-inline: clamp(20px, 6vw, 96px);
     position: fixed;
-    z-index: 1;
+    z-index: 4;
 }
 .leftnavbar{
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 60px;
+}
+header a:hover{
+    color: var(--accent);
+    font-weight: bolder;
+    transition: 200ms;
 }
 /* Mobile pequeno */
 @media (max-width: 390px) { 

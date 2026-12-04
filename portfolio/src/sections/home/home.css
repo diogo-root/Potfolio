@@ -6,7 +6,7 @@
     linear-gradient(90deg, var(--color-mist-10) 1px, transparent 1px);
 
     background-size: 50px 50px; 
-    min-height: 100vh;
+    min-height: calc(100svh - 50px);   
     box-sizing: border-box;
     display: flex;
     justify-content: space-between;
@@ -30,12 +30,20 @@
 }
 
 .left h1{
-    font-size: var(--text-h1);
+    font-size: var(--text-h2);
     font-weight: 100;
+    line-height: 1;
 }
 .left button{
-    width: 200px;
+    width: 100%;
     height: 50px;
+    background: none;
+    color: var(--text-on-dark);
+}
+.left button:hover{
+    background-color: var(--bg);
+    color: var(--color-forest);
+    transition: 500ms;
 }
 
 .showcase {
@@ -73,7 +81,11 @@
     object-fit: cover;
     display: block;
 }
-
+.window img:hover{
+    width: 101%;
+    height: 101%;
+    transition: 500ms;
+}
 .mobilelogo{
     display: none;
 }
@@ -118,8 +130,6 @@
     }
 
 }
-
-
 
 
 /*Ajuste em resolucoes maiores*/

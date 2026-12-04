@@ -11,8 +11,8 @@ function Home(){
                     <span className="mobile-text">// INDEPENDENT WEB DEVELOPER . ITALY</span>
                 </p>
                 <h1>
-                    <span className="desktop-text">I turn Ideas into digital experiences. Built with purpose.</span>
-                    <span className="mobile-text">I turn Ideas into digital experiences.</span>
+                    <span className="desktop-text">I turn ideas into digital experiences. <br /> Built with purpose.</span>
+                    <span className="mobile-text">I turn ideas into digital experiences.</span>
                     
                 </h1>
                 <p>
