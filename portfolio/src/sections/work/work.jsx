@@ -2,7 +2,14 @@
     function work(){
         return(
             <section className="work">
-                <h1>ola</h1>
+                <div className="headerwork">
+                    <ul>
+                        <li>BUILD</li>
+                        <li>EXPLORE</li>
+                        <li>CREATE</li>
+                        <li>IMPROVE</li>
+                    </ul>
+                </div>
             </section>
         );
     }
