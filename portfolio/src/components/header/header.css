@@ -11,6 +11,9 @@ header{
     position: fixed;
     z-index: 4;
 }
+header h1{
+    font-size: var(--text-h3);
+}
 .leftnavbar{
     display: flex;
     align-items: center;
@@ -18,7 +21,7 @@ header{
     gap: 60px;
 }
 header a:hover{
-    color: var(--accent);
+    color: var(--color-earth);
     font-weight: bolder;
     transition: 200ms;
 }

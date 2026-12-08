@@ -42,7 +42,7 @@
     border: 1px solid var(--bg);
 }
 .left button:hover{
-    background-color: var(--bg);
+    background-color: var(--color-mist);
     color: var(--color-forest);
     transition: 500ms;
 }
