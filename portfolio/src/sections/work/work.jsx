@@ -1,14 +1,20 @@
     import "../work/work.css";
+    import { Marquee } from "@/components/ui/marquee"
     function work(){
         return(
             <section className="work">
                 <div className="headerwork">
-                    <ul>
-                        <li>BUILD</li>
-                        <li>EXPLORE</li>
-                        <li>CREATE</li>
-                        <li>IMPROVE</li>
-                    </ul>
+                    <Marquee 
+                    pauseOnHover
+                    reverse
+                    repeat={7}
+                    className="[--duration:5s] [--gap:1rem]"
+                    >
+                        <span>BUILD</span>
+                        <span>EXPLORE</span>
+                        <span>CREATE</span>
+                        <span>IMPROVE</span>
+                    </Marquee>
                 </div>
             </section>
         );

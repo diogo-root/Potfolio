@@ -39,6 +39,7 @@
     height: 50px;
     background: none;
     color: var(--text-on-dark);
+    border: 1px solid var(--bg);
 }
 .left button:hover{
     background-color: var(--bg);
