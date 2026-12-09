@@ -1,6 +1,5 @@
     import "../work/work.css";
     import { Marquee } from "@/components/ui/marquee";
-    import image from "../../assets/img1.jpg";
 
     function work(){
         return(
@@ -28,7 +27,7 @@
                             <p>INDEX 2025-2026 <br /> 3 Entries</p>
                         </div>
                         <div className="imgContainer">
-                            <img src = {image} alt="Image QIVREN TASKS" />
+                            <img src = "#" alt="Image QIVREN TASKS" />
                         </div>
                     </div>
                     <div className="PrincipalContentRight">
