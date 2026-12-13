@@ -6,7 +6,7 @@
     linear-gradient(90deg, var(--color-mist-10) 1px, transparent 1px);
 
     background-size: 50px 50px; 
-    min-height: calc(100svh - 50px);   
+    min-height: calc(90svh - 50px);   
     box-sizing: border-box;
     display: flex;
     justify-content: space-between;
