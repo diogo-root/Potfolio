@@ -1,5 +1,5 @@
 .home{
-    background-color: var(--color-forest);
+    background-color: var(red);
     color: var(--color-paper);
     background-image:
     linear-gradient(var(--color-mist-10) 1px, transparent 1px),
